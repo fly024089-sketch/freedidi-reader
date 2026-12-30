@@ -2,6 +2,10 @@
 
 为 [freedidi.com](https://www.freedidi.com/)（零度博客）制作的非官方 Android 精简阅读器。
 
+## 下载安装
+
+到 [Releases 页面](https://github.com/fly024089-sketch/freedidi-reader/releases/latest) 下载最新版 `freedidi-reader-v*.apk`，允许未知来源后安装即可，支持 Android 8.0 以上。
+
 ## 功能
 
 - 文章卡片列表：封面、分类、日期、标题、摘要
